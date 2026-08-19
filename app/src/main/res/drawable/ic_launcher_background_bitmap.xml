@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Source PNG: /Users/saumyabratadutt/Downloads/Ordinary Notes.png (512×512, RGB) -->
+<!-- Used as the "background" tile layer of the adaptive launcher icon.  -->
+<!-- Pre-rendered at 5 mipmap densities (mdpi 108px ... xxxhdpi 432px).   -->
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:src="@mipmap/ic_launcher_background_bitmap" />

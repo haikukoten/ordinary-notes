@@ -1,0 +1,2940 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<issues format="6" by="lint 9.3.0" type="baseline" client="gradle" dependencies="false" name="AGP (9.3.0)" variant="all" version="9.3.0">
+
+    <issue
+        id="MissingClass"
+        message="Class referenced in the manifest, `com.asmody.comfortnotes.NotesApp`, was not found in the project or the libraries"
+        errorLine1="        android:name=&quot;.NotesApp&quot;"
+        errorLine2="                      ~~~~~~~~~">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="6"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="MissingClass"
+        message="Class referenced in the manifest, `com.asmody.comfortnotes.MainActivity`, was not found in the project or the libraries"
+        errorLine1="            android:name=&quot;.MainActivity&quot;"
+        errorLine2="                          ~~~~~~~~~~~~~">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="16"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="OldTargetApi"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details."
+        errorLine1="        targetSdk = 36"
+        errorLine2="        ~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="35"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="AndroidGradlePluginVersion"
+        message="A newer version of Gradle than 9.5.0 is available: 9.6.1"
+        errorLine1="distributionUrl=https\://services.gradle.org/distributions/gradle-9.5.0-bin.zip"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="$HOME/AndroidStudioProjects/notesapp/gradle/wrapper/gradle-wrapper.properties"
+            line="5"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of `compileSdk` than 36 is available: 37"
+        errorLine1="        version = release(36) {"
+        errorLine2="                  ^">
+        <location
+            file="build.gradle.kts"
+            line="27"
+            column="19"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.core:core-ktx than 1.13.1 is available: 1.19.0"
+        errorLine1="coreKtx = &quot;1.13.1&quot;"
+        errorLine2="          ~~~~~~~~">
+        <location
+            file="$HOME/AndroidStudioProjects/notesapp/gradle/libs.versions.toml"
+            line="4"
+            column="11"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.8.7 is available: 2.11.0"
+        errorLine1="lifecycle = &quot;2.8.7&quot;"
+        errorLine2="            ~~~~~~~">
+        <location
+            file="$HOME/AndroidStudioProjects/notesapp/gradle/libs.versions.toml"
+            line="5"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.8.7 is available: 2.11.0"
+        errorLine1="lifecycle = &quot;2.8.7&quot;"
+        errorLine2="            ~~~~~~~">
+        <location
+            file="$HOME/AndroidStudioProjects/notesapp/gradle/libs.versions.toml"
+            line="5"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.activity:activity-compose than 1.9.3 is available: 1.13.0"
+        errorLine1="activityCompose = &quot;1.9.3&quot;"
+        errorLine2="                  ~~~~~~~">
+        <location
+            file="$HOME/AndroidStudioProjects/notesapp/gradle/libs.versions.toml"
+            line="6"
+            column="19"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.compose:compose-bom than 2024.10.01 is available: 2026.06.01"
+        errorLine1="composeBom = &quot;2024.10.01&quot;"
+        errorLine2="             ~~~~~~~~~~~~">
+        <location
+            file="$HOME/AndroidStudioProjects/notesapp/gradle/libs.versions.toml"
+            line="7"
+            column="14"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.room:room-compiler than 2.7.0 is available: 2.8.4"
+        errorLine1="room = &quot;2.7.0&quot;"
+        errorLine2="       ~~~~~~~">
+        <location
+            file="$HOME/AndroidStudioProjects/notesapp/gradle/libs.versions.toml"
+            line="8"
+            column="8"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.room:room-ktx than 2.7.0 is available: 2.8.4"
+        errorLine1="room = &quot;2.7.0&quot;"
+        errorLine2="       ~~~~~~~">
+        <location
+            file="$HOME/AndroidStudioProjects/notesapp/gradle/libs.versions.toml"
+            line="8"
+            column="8"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.room:room-runtime than 2.7.0 is available: 2.8.4"
+        errorLine1="room = &quot;2.7.0&quot;"
+        errorLine2="       ~~~~~~~">
+        <location
+            file="$HOME/AndroidStudioProjects/notesapp/gradle/libs.versions.toml"
+            line="8"
+            column="8"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.test.ext:junit than 1.2.1 is available: 1.3.0"
+        errorLine1="junitVersion = &quot;1.2.1&quot;"
+        errorLine2="               ~~~~~~~">
+        <location
+            file="$HOME/AndroidStudioProjects/notesapp/gradle/libs.versions.toml"
+            line="12"
+            column="16"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.test.espresso:espresso-core than 3.6.1 is available: 3.7.0"
+        errorLine1="espressoCore = &quot;3.6.1&quot;"
+        errorLine2="               ~~~~~~~">
+        <location
+            file="$HOME/AndroidStudioProjects/notesapp/gradle/libs.versions.toml"
+            line="13"
+            column="16"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.test:core than 1.6.1 is available: 1.7.0"
+        errorLine1="androidxTestCore = &quot;1.6.1&quot;"
+        errorLine2="                   ~~~~~~~">
+        <location
+            file="$HOME/AndroidStudioProjects/notesapp/gradle/libs.versions.toml"
+            line="15"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.test:runner than 1.6.2 is available: 1.7.0"
+        errorLine1="androidxTestRunner = &quot;1.6.2&quot;"
+        errorLine2="                     ~~~~~~~">
+        <location
+            file="$HOME/AndroidStudioProjects/notesapp/gradle/libs.versions.toml"
+            line="16"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="NewerVersionAvailable"
+        message="A newer version of org.jetbrains.kotlin.plugin.compose than 2.1.0 is available: 2.4.10"
+        errorLine1="kotlin = &quot;2.1.0&quot;"
+        errorLine2="         ~~~~~~~">
+        <location
+            file="$HOME/AndroidStudioProjects/notesapp/gradle/libs.versions.toml"
+            line="3"
+            column="10"/>
+    </issue>
+
+    <issue
+        id="NewerVersionAvailable"
+        message="A newer version of org.jetbrains.kotlin.plugin.serialization than 2.1.0 is available: 2.4.10"
+        errorLine1="kotlin = &quot;2.1.0&quot;"
+        errorLine2="         ~~~~~~~">
+        <location
+            file="$HOME/AndroidStudioProjects/notesapp/gradle/libs.versions.toml"
+            line="3"
+            column="10"/>
+    </issue>
+
+    <issue
+        id="NewerVersionAvailable"
+        message="A newer version of org.jetbrains.kotlinx:kotlinx-serialization-json than 1.7.3 is available: 1.11.0"
+        errorLine1="serialization = &quot;1.7.3&quot;"
+        errorLine2="                ~~~~~~~">
+        <location
+            file="$HOME/AndroidStudioProjects/notesapp/gradle/libs.versions.toml"
+            line="10"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="NewerVersionAvailable"
+        message="A newer version of org.robolectric:robolectric than 4.13 is available: 4.16.1"
+        errorLine1="robolectric = &quot;4.13&quot;"
+        errorLine2="              ~~~~~~">
+        <location
+            file="$HOME/AndroidStudioProjects/notesapp/gradle/libs.versions.toml"
+            line="14"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewerVersionAvailable"
+        message="A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-test than 1.8.1 is available: 1.11.0"
+        errorLine1="coroutinesTest = &quot;1.8.1&quot;"
+        errorLine2="                 ~~~~~~~">
+        <location
+            file="$HOME/AndroidStudioProjects/notesapp/gradle/libs.versions.toml"
+            line="17"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomDatabase.createOpenDelegate can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="  protected override fun createOpenDelegate(): RoomOpenDelegate {"
+        errorLine2="                         ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="34"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomOpenDelegate can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="  protected override fun createOpenDelegate(): RoomOpenDelegate {"
+        errorLine2="                                               ~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="34"
+            column="48"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomOpenDelegate can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    val _openDelegate: RoomOpenDelegate = object : RoomOpenDelegate(1,"
+        errorLine2="                       ~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="35"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomOpenDelegate can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    val _openDelegate: RoomOpenDelegate = object : RoomOpenDelegate(1,"
+        errorLine2="                                          ^">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="35"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomOpenDelegate can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    val _openDelegate: RoomOpenDelegate = object : RoomOpenDelegate(1,"
+        errorLine2="                                                   ~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="35"
+            column="52"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomOpenDelegate can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        &quot;fd87307e2c975b1459ac5b3c856d118e&quot;, &quot;0cc684c589f6ae437bfce3525d90c2cd&quot;) {"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="36"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomOpenDelegate can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        &quot;fd87307e2c975b1459ac5b3c856d118e&quot;, &quot;0cc684c589f6ae437bfce3525d90c2cd&quot;) {"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="36"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomOpenDelegate can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        &quot;fd87307e2c975b1459ac5b3c856d118e&quot;, &quot;0cc684c589f6ae437bfce3525d90c2cd&quot;) {"
+        errorLine2="                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="36"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomOpenDelegate can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        &quot;fd87307e2c975b1459ac5b3c856d118e&quot;, &quot;0cc684c589f6ae437bfce3525d90c2cd&quot;) {"
+        errorLine2="                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="36"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomOpenDelegate.createAllTables can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="      public override fun createAllTables(connection: SQLiteConnection) {"
+        errorLine2="                          ~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="37"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomOpenDelegate.dropAllTables can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="      public override fun dropAllTables(connection: SQLiteConnection) {"
+        errorLine2="                          ~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="46"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomOpenDelegate.onCreate can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="      public override fun onCreate(connection: SQLiteConnection) {"
+        errorLine2="                          ~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="50"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomOpenDelegate.onOpen can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="      public override fun onOpen(connection: SQLiteConnection) {"
+        errorLine2="                          ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="53"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomDatabase.internalInitInvalidationTracker can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        internalInitInvalidationTracker(connection)"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="55"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomOpenDelegate.onPreMigrate can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="      public override fun onPreMigrate(connection: SQLiteConnection) {"
+        errorLine2="                          ~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="58"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="DBUtil__DBUtilKt.dropFtsSyncTriggers can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        dropFtsSyncTriggers(connection)"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="59"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomOpenDelegate.onPostMigrate can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="      public override fun onPostMigrate(connection: SQLiteConnection) {"
+        errorLine2="                          ~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="62"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomOpenDelegate.onValidateSchema can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="      public override fun onValidateSchema(connection: SQLiteConnection):"
+        errorLine2="                          ~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="65"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="ValidationResult can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="          RoomOpenDelegate.ValidationResult {"
+        errorLine2="          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="66"
+            column="11"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnsPages: MutableMap&lt;String, TableInfo.Column> = mutableMapOf()"
+        errorLine2="                                              ~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="67"
+            column="47"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;id&quot;, TableInfo.Column(&quot;id&quot;, &quot;TEXT&quot;, true, 1, null,"
+        errorLine2="                                          ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="68"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;id&quot;, TableInfo.Column(&quot;id&quot;, &quot;TEXT&quot;, true, 1, null,"
+        errorLine2="                                                 ~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="68"
+            column="50"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;id&quot;, TableInfo.Column(&quot;id&quot;, &quot;TEXT&quot;, true, 1, null,"
+        errorLine2="                                                       ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="68"
+            column="56"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;id&quot;, TableInfo.Column(&quot;id&quot;, &quot;TEXT&quot;, true, 1, null,"
+        errorLine2="                                                                        ~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="68"
+            column="73"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.CREATED_FROM_ENTITY can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="69"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.Companion can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="            ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="69"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;parentId&quot;, TableInfo.Column(&quot;parentId&quot;, &quot;TEXT&quot;, false, 0, null,"
+        errorLine2="                                                ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="70"
+            column="49"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;parentId&quot;, TableInfo.Column(&quot;parentId&quot;, &quot;TEXT&quot;, false, 0, null,"
+        errorLine2="                                                       ~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="70"
+            column="56"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;parentId&quot;, TableInfo.Column(&quot;parentId&quot;, &quot;TEXT&quot;, false, 0, null,"
+        errorLine2="                                                                   ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="70"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;parentId&quot;, TableInfo.Column(&quot;parentId&quot;, &quot;TEXT&quot;, false, 0, null,"
+        errorLine2="                                                                                     ~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="70"
+            column="86"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.CREATED_FROM_ENTITY can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="71"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.Companion can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="            ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="71"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;workspaceId&quot;, TableInfo.Column(&quot;workspaceId&quot;, &quot;TEXT&quot;, true, 0, null,"
+        errorLine2="                                                   ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="72"
+            column="52"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;workspaceId&quot;, TableInfo.Column(&quot;workspaceId&quot;, &quot;TEXT&quot;, true, 0, null,"
+        errorLine2="                                                          ~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="72"
+            column="59"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;workspaceId&quot;, TableInfo.Column(&quot;workspaceId&quot;, &quot;TEXT&quot;, true, 0, null,"
+        errorLine2="                                                                         ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="72"
+            column="74"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;workspaceId&quot;, TableInfo.Column(&quot;workspaceId&quot;, &quot;TEXT&quot;, true, 0, null,"
+        errorLine2="                                                                                          ~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="72"
+            column="91"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.CREATED_FROM_ENTITY can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="73"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.Companion can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="            ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="73"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;title&quot;, TableInfo.Column(&quot;title&quot;, &quot;TEXT&quot;, true, 0, null,"
+        errorLine2="                                             ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="74"
+            column="46"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;title&quot;, TableInfo.Column(&quot;title&quot;, &quot;TEXT&quot;, true, 0, null,"
+        errorLine2="                                                    ~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="74"
+            column="53"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;title&quot;, TableInfo.Column(&quot;title&quot;, &quot;TEXT&quot;, true, 0, null,"
+        errorLine2="                                                             ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="74"
+            column="62"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;title&quot;, TableInfo.Column(&quot;title&quot;, &quot;TEXT&quot;, true, 0, null,"
+        errorLine2="                                                                              ~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="74"
+            column="79"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.CREATED_FROM_ENTITY can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="75"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.Companion can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="            ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="75"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;icon&quot;, TableInfo.Column(&quot;icon&quot;, &quot;TEXT&quot;, false, 0, null,"
+        errorLine2="                                            ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="76"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;icon&quot;, TableInfo.Column(&quot;icon&quot;, &quot;TEXT&quot;, false, 0, null,"
+        errorLine2="                                                   ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="76"
+            column="52"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;icon&quot;, TableInfo.Column(&quot;icon&quot;, &quot;TEXT&quot;, false, 0, null,"
+        errorLine2="                                                           ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="76"
+            column="60"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;icon&quot;, TableInfo.Column(&quot;icon&quot;, &quot;TEXT&quot;, false, 0, null,"
+        errorLine2="                                                                             ~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="76"
+            column="78"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.CREATED_FROM_ENTITY can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="77"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.Companion can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="            ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="77"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;blocksJson&quot;, TableInfo.Column(&quot;blocksJson&quot;, &quot;TEXT&quot;, true, 0, null,"
+        errorLine2="                                                  ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="78"
+            column="51"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;blocksJson&quot;, TableInfo.Column(&quot;blocksJson&quot;, &quot;TEXT&quot;, true, 0, null,"
+        errorLine2="                                                         ~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="78"
+            column="58"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;blocksJson&quot;, TableInfo.Column(&quot;blocksJson&quot;, &quot;TEXT&quot;, true, 0, null,"
+        errorLine2="                                                                       ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="78"
+            column="72"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;blocksJson&quot;, TableInfo.Column(&quot;blocksJson&quot;, &quot;TEXT&quot;, true, 0, null,"
+        errorLine2="                                                                                        ~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="78"
+            column="89"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.CREATED_FROM_ENTITY can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="79"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.Companion can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="            ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="79"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;isDeleted&quot;, TableInfo.Column(&quot;isDeleted&quot;, &quot;INTEGER&quot;, true, 0, null,"
+        errorLine2="                                                 ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="80"
+            column="50"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;isDeleted&quot;, TableInfo.Column(&quot;isDeleted&quot;, &quot;INTEGER&quot;, true, 0, null,"
+        errorLine2="                                                        ~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="80"
+            column="57"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;isDeleted&quot;, TableInfo.Column(&quot;isDeleted&quot;, &quot;INTEGER&quot;, true, 0, null,"
+        errorLine2="                                                                     ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="80"
+            column="70"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;isDeleted&quot;, TableInfo.Column(&quot;isDeleted&quot;, &quot;INTEGER&quot;, true, 0, null,"
+        errorLine2="                                                                                         ~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="80"
+            column="90"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.CREATED_FROM_ENTITY can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="81"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.Companion can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="            ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="81"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;deletedAt&quot;, TableInfo.Column(&quot;deletedAt&quot;, &quot;INTEGER&quot;, false, 0, null,"
+        errorLine2="                                                 ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="82"
+            column="50"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;deletedAt&quot;, TableInfo.Column(&quot;deletedAt&quot;, &quot;INTEGER&quot;, false, 0, null,"
+        errorLine2="                                                        ~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="82"
+            column="57"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;deletedAt&quot;, TableInfo.Column(&quot;deletedAt&quot;, &quot;INTEGER&quot;, false, 0, null,"
+        errorLine2="                                                                     ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="82"
+            column="70"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;deletedAt&quot;, TableInfo.Column(&quot;deletedAt&quot;, &quot;INTEGER&quot;, false, 0, null,"
+        errorLine2="                                                                                          ~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="82"
+            column="91"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.CREATED_FROM_ENTITY can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="83"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.Companion can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="            ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="83"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;createdAt&quot;, TableInfo.Column(&quot;createdAt&quot;, &quot;INTEGER&quot;, true, 0, null,"
+        errorLine2="                                                 ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="84"
+            column="50"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;createdAt&quot;, TableInfo.Column(&quot;createdAt&quot;, &quot;INTEGER&quot;, true, 0, null,"
+        errorLine2="                                                        ~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="84"
+            column="57"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;createdAt&quot;, TableInfo.Column(&quot;createdAt&quot;, &quot;INTEGER&quot;, true, 0, null,"
+        errorLine2="                                                                     ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="84"
+            column="70"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;createdAt&quot;, TableInfo.Column(&quot;createdAt&quot;, &quot;INTEGER&quot;, true, 0, null,"
+        errorLine2="                                                                                         ~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="84"
+            column="90"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.CREATED_FROM_ENTITY can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="85"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.Companion can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="            ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="85"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;updatedAt&quot;, TableInfo.Column(&quot;updatedAt&quot;, &quot;INTEGER&quot;, true, 0, null,"
+        errorLine2="                                                 ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="86"
+            column="50"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;updatedAt&quot;, TableInfo.Column(&quot;updatedAt&quot;, &quot;INTEGER&quot;, true, 0, null,"
+        errorLine2="                                                        ~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="86"
+            column="57"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;updatedAt&quot;, TableInfo.Column(&quot;updatedAt&quot;, &quot;INTEGER&quot;, true, 0, null,"
+        errorLine2="                                                                     ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="86"
+            column="70"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;updatedAt&quot;, TableInfo.Column(&quot;updatedAt&quot;, &quot;INTEGER&quot;, true, 0, null,"
+        errorLine2="                                                                                         ~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="86"
+            column="90"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.CREATED_FROM_ENTITY can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="87"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.Companion can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="            ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="87"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;orderIndex&quot;, TableInfo.Column(&quot;orderIndex&quot;, &quot;INTEGER&quot;, true, 0, null,"
+        errorLine2="                                                  ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="88"
+            column="51"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;orderIndex&quot;, TableInfo.Column(&quot;orderIndex&quot;, &quot;INTEGER&quot;, true, 0, null,"
+        errorLine2="                                                         ~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="88"
+            column="58"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;orderIndex&quot;, TableInfo.Column(&quot;orderIndex&quot;, &quot;INTEGER&quot;, true, 0, null,"
+        errorLine2="                                                                       ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="88"
+            column="72"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Column can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _columnsPages.put(&quot;orderIndex&quot;, TableInfo.Column(&quot;orderIndex&quot;, &quot;INTEGER&quot;, true, 0, null,"
+        errorLine2="                                                                                           ~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="88"
+            column="92"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.CREATED_FROM_ENTITY can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="89"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.Companion can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            TableInfo.CREATED_FROM_ENTITY))"
+        errorLine2="            ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="89"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="ForeignKey can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _foreignKeysPages: MutableSet&lt;TableInfo.ForeignKey> = mutableSetOf()"
+        errorLine2="                                          ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="90"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="ForeignKey can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _foreignKeysPages.add(TableInfo.ForeignKey(&quot;pages&quot;, &quot;CASCADE&quot;, &quot;NO ACTION&quot;,"
+        errorLine2="                                        ~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="91"
+            column="41"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="ForeignKey can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _foreignKeysPages.add(TableInfo.ForeignKey(&quot;pages&quot;, &quot;CASCADE&quot;, &quot;NO ACTION&quot;,"
+        errorLine2="                                                   ~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="91"
+            column="52"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="ForeignKey can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _foreignKeysPages.add(TableInfo.ForeignKey(&quot;pages&quot;, &quot;CASCADE&quot;, &quot;NO ACTION&quot;,"
+        errorLine2="                                                            ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="91"
+            column="61"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="ForeignKey can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _foreignKeysPages.add(TableInfo.ForeignKey(&quot;pages&quot;, &quot;CASCADE&quot;, &quot;NO ACTION&quot;,"
+        errorLine2="                                                                       ~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="91"
+            column="72"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="ForeignKey can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            listOf(&quot;parentId&quot;), listOf(&quot;id&quot;)))"
+        errorLine2="            ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="92"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="ForeignKey can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            listOf(&quot;parentId&quot;), listOf(&quot;id&quot;)))"
+        errorLine2="                                ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="92"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Index can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _indicesPages: MutableSet&lt;TableInfo.Index> = mutableSetOf()"
+        errorLine2="                                      ~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="93"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Index can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _indicesPages.add(TableInfo.Index(&quot;index_pages_parentId&quot;, false, listOf(&quot;parentId&quot;),"
+        errorLine2="                                    ~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="94"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Index can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _indicesPages.add(TableInfo.Index(&quot;index_pages_parentId&quot;, false, listOf(&quot;parentId&quot;),"
+        errorLine2="                                          ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="94"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Index can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _indicesPages.add(TableInfo.Index(&quot;index_pages_parentId&quot;, false, listOf(&quot;parentId&quot;),"
+        errorLine2="                                                                         ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="94"
+            column="74"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Index can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            listOf(&quot;ASC&quot;)))"
+        errorLine2="            ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="95"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Index can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _indicesPages.add(TableInfo.Index(&quot;index_pages_workspaceId&quot;, false, listOf(&quot;workspaceId&quot;),"
+        errorLine2="                                    ~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="96"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Index can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _indicesPages.add(TableInfo.Index(&quot;index_pages_workspaceId&quot;, false, listOf(&quot;workspaceId&quot;),"
+        errorLine2="                                          ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="96"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Index can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _indicesPages.add(TableInfo.Index(&quot;index_pages_workspaceId&quot;, false, listOf(&quot;workspaceId&quot;),"
+        errorLine2="                                                                            ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="96"
+            column="77"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Index can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            listOf(&quot;ASC&quot;)))"
+        errorLine2="            ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="97"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Index can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _indicesPages.add(TableInfo.Index(&quot;index_pages_isDeleted&quot;, false, listOf(&quot;isDeleted&quot;),"
+        errorLine2="                                    ~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="98"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Index can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _indicesPages.add(TableInfo.Index(&quot;index_pages_isDeleted&quot;, false, listOf(&quot;isDeleted&quot;),"
+        errorLine2="                                          ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="98"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Index can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        _indicesPages.add(TableInfo.Index(&quot;index_pages_isDeleted&quot;, false, listOf(&quot;isDeleted&quot;),"
+        errorLine2="                                                                          ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="98"
+            column="75"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Index can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            listOf(&quot;ASC&quot;)))"
+        errorLine2="            ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="99"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _infoPages: TableInfo = TableInfo(&quot;pages&quot;, _columnsPages, _foreignKeysPages,"
+        errorLine2="                        ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="100"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _infoPages: TableInfo = TableInfo(&quot;pages&quot;, _columnsPages, _foreignKeysPages,"
+        errorLine2="                                    ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="100"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _infoPages: TableInfo = TableInfo(&quot;pages&quot;, _columnsPages, _foreignKeysPages,"
+        errorLine2="                                              ~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="100"
+            column="47"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _infoPages: TableInfo = TableInfo(&quot;pages&quot;, _columnsPages, _foreignKeysPages,"
+        errorLine2="                                                       ~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="100"
+            column="56"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _infoPages: TableInfo = TableInfo(&quot;pages&quot;, _columnsPages, _foreignKeysPages,"
+        errorLine2="                                                                      ~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="100"
+            column="71"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="            _indicesPages)"
+        errorLine2="            ~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="101"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Companion.read can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _existingPages: TableInfo = read(connection, &quot;pages&quot;)"
+        errorLine2="                                        ~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="102"
+            column="41"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Companion.read can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _existingPages: TableInfo = read(connection, &quot;pages&quot;)"
+        errorLine2="                                             ~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="102"
+            column="46"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="Companion.read can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _existingPages: TableInfo = read(connection, &quot;pages&quot;)"
+        errorLine2="                                                         ~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="102"
+            column="58"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _existingPages: TableInfo = read(connection, &quot;pages&quot;)"
+        errorLine2="                            ~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="102"
+            column="29"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.equals can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        if (!_infoPages.equals(_existingPages)) {"
+        errorLine2="                        ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="103"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="TableInfo.equals can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        if (!_infoPages.equals(_existingPages)) {"
+        errorLine2="                               ~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="103"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="ValidationResult can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="          return RoomOpenDelegate.ValidationResult(false, &quot;&quot;&quot;"
+        errorLine2="                                  ~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="104"
+            column="35"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="ValidationResult can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="          return RoomOpenDelegate.ValidationResult(false, &quot;&quot;&quot;"
+        errorLine2="                                                          ^">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="104"
+            column="59"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="ValidationResult can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        return RoomOpenDelegate.ValidationResult(true, null)"
+        errorLine2="                                ~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="112"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="ValidationResult can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        return RoomOpenDelegate.ValidationResult(true, null)"
+        errorLine2="                                                       ~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="112"
+            column="56"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="InvalidationTracker can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    return InvalidationTracker(this, _shadowTablesMap, _viewTables, &quot;pages&quot;)"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="121"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomDatabase.performClear can only be called from within the same library group (referenced groupId=`androidx.room` from groupId=`notes app`)"
+        errorLine1="    super.performClear(true, &quot;pages&quot;)"
+        errorLine2="          ~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="125"
+            column="11"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomDatabase.getRequiredTypeConverterClasses can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="  protected override fun getRequiredTypeConverterClasses(): Map&lt;KClass&lt;*>, List&lt;KClass&lt;*>>> {"
+        errorLine2="                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="128"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomDatabase.getRequiredAutoMigrationSpecClasses can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="  public override fun getRequiredAutoMigrationSpecClasses(): Set&lt;KClass&lt;out AutoMigrationSpec>> {"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="134"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="RoomDatabase.createAutoMigrations can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="      fun createAutoMigrations(autoMigrationSpecs: Map&lt;KClass&lt;out AutoMigrationSpec>, AutoMigrationSpec>):"
+        errorLine2="          ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/NotesDatabase_Impl.kt"
+            line="140"
+            column="11"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="EntityInsertAdapter can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="  private val __insertAdapterOfPageEntity: EntityInsertAdapter&lt;PageEntity>"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="29"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="EntityDeleteOrUpdateAdapter can only be accessed from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="  private val __updateAdapterOfPageEntity: EntityDeleteOrUpdateAdapter&lt;PageEntity>"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="31"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="EntityInsertAdapter can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    this.__insertAdapterOfPageEntity = object : EntityInsertAdapter&lt;PageEntity>() {"
+        errorLine2="                                       ^">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="34"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="EntityInsertAdapter can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    this.__insertAdapterOfPageEntity = object : EntityInsertAdapter&lt;PageEntity>() {"
+        errorLine2="                                                ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="34"
+            column="49"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="EntityInsertAdapter.createQuery can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="      protected override fun createQuery(): String ="
+        errorLine2="                             ~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="35"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="EntityInsertAdapter.bind can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="      protected override fun bind(statement: SQLiteStatement, entity: PageEntity) {"
+        errorLine2="                             ~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="38"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="EntityDeleteOrUpdateAdapter can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    this.__updateAdapterOfPageEntity = object : EntityDeleteOrUpdateAdapter&lt;PageEntity>() {"
+        errorLine2="                                       ^">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="67"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="EntityDeleteOrUpdateAdapter can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    this.__updateAdapterOfPageEntity = object : EntityDeleteOrUpdateAdapter&lt;PageEntity>() {"
+        errorLine2="                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="67"
+            column="49"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="EntityDeleteOrUpdateAdapter.createQuery can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="      protected override fun createQuery(): String ="
+        errorLine2="                             ~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="68"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="EntityDeleteOrUpdateAdapter.bind can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="      protected override fun bind(statement: SQLiteStatement, entity: PageEntity) {"
+        errorLine2="                             ~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="71"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="DBUtil__DBUtil_androidKt.performSuspending can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="  public override suspend fun upsert(page: PageEntity): Unit = performSuspending(__db, false, true)"
+        errorLine2="                                                               ~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="103"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="EntityInsertAdapter.insert can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    __insertAdapterOfPageEntity.insert(_connection, page)"
+        errorLine2="                                ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="105"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="EntityInsertAdapter.insert can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    __insertAdapterOfPageEntity.insert(_connection, page)"
+        errorLine2="                                       ~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="105"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="EntityInsertAdapter.insert can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    __insertAdapterOfPageEntity.insert(_connection, page)"
+        errorLine2="                                                    ~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="105"
+            column="53"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="DBUtil__DBUtil_androidKt.performSuspending can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="  public override suspend fun update(page: PageEntity): Unit = performSuspending(__db, false, true)"
+        errorLine2="                                                               ~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="108"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="EntityDeleteOrUpdateAdapter.handle can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    __updateAdapterOfPageEntity.handle(_connection, page)"
+        errorLine2="                                ~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="110"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="EntityDeleteOrUpdateAdapter.handle can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    __updateAdapterOfPageEntity.handle(_connection, page)"
+        errorLine2="                                       ~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="110"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="EntityDeleteOrUpdateAdapter.handle can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    __updateAdapterOfPageEntity.handle(_connection, page)"
+        errorLine2="                                                    ~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="110"
+            column="53"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="FlowUtil.createFlow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    return createFlow(__db, false, arrayOf(&quot;pages&quot;)) { _connection ->"
+        errorLine2="           ~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="116"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfId: Int = getColumnIndexOrThrow(_stmt, &quot;id&quot;)"
+        errorLine2="                                    ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="125"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfParentId: Int = getColumnIndexOrThrow(_stmt, &quot;parentId&quot;)"
+        errorLine2="                                          ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="126"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfWorkspaceId: Int = getColumnIndexOrThrow(_stmt, &quot;workspaceId&quot;)"
+        errorLine2="                                             ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="127"
+            column="46"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfTitle: Int = getColumnIndexOrThrow(_stmt, &quot;title&quot;)"
+        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="128"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfIcon: Int = getColumnIndexOrThrow(_stmt, &quot;icon&quot;)"
+        errorLine2="                                      ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="129"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfBlocksJson: Int = getColumnIndexOrThrow(_stmt, &quot;blocksJson&quot;)"
+        errorLine2="                                            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="130"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfIsDeleted: Int = getColumnIndexOrThrow(_stmt, &quot;isDeleted&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="131"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfDeletedAt: Int = getColumnIndexOrThrow(_stmt, &quot;deletedAt&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="132"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfCreatedAt: Int = getColumnIndexOrThrow(_stmt, &quot;createdAt&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="133"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfUpdatedAt: Int = getColumnIndexOrThrow(_stmt, &quot;updatedAt&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="134"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfOrderIndex: Int = getColumnIndexOrThrow(_stmt, &quot;orderIndex&quot;)"
+        errorLine2="                                            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="135"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="FlowUtil.createFlow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    return createFlow(__db, false, arrayOf(&quot;pages&quot;)) { _connection ->"
+        errorLine2="           ~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="187"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfId: Int = getColumnIndexOrThrow(_stmt, &quot;id&quot;)"
+        errorLine2="                                    ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="190"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfParentId: Int = getColumnIndexOrThrow(_stmt, &quot;parentId&quot;)"
+        errorLine2="                                          ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="191"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfWorkspaceId: Int = getColumnIndexOrThrow(_stmt, &quot;workspaceId&quot;)"
+        errorLine2="                                             ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="192"
+            column="46"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfTitle: Int = getColumnIndexOrThrow(_stmt, &quot;title&quot;)"
+        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="193"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfIcon: Int = getColumnIndexOrThrow(_stmt, &quot;icon&quot;)"
+        errorLine2="                                      ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="194"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfBlocksJson: Int = getColumnIndexOrThrow(_stmt, &quot;blocksJson&quot;)"
+        errorLine2="                                            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="195"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfIsDeleted: Int = getColumnIndexOrThrow(_stmt, &quot;isDeleted&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="196"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfDeletedAt: Int = getColumnIndexOrThrow(_stmt, &quot;deletedAt&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="197"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfCreatedAt: Int = getColumnIndexOrThrow(_stmt, &quot;createdAt&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="198"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfUpdatedAt: Int = getColumnIndexOrThrow(_stmt, &quot;updatedAt&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="199"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfOrderIndex: Int = getColumnIndexOrThrow(_stmt, &quot;orderIndex&quot;)"
+        errorLine2="                                            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="200"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="FlowUtil.createFlow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    return createFlow(__db, false, arrayOf(&quot;pages&quot;)) { _connection ->"
+        errorLine2="           ~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="251"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfId: Int = getColumnIndexOrThrow(_stmt, &quot;id&quot;)"
+        errorLine2="                                    ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="254"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfParentId: Int = getColumnIndexOrThrow(_stmt, &quot;parentId&quot;)"
+        errorLine2="                                          ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="255"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfWorkspaceId: Int = getColumnIndexOrThrow(_stmt, &quot;workspaceId&quot;)"
+        errorLine2="                                             ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="256"
+            column="46"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfTitle: Int = getColumnIndexOrThrow(_stmt, &quot;title&quot;)"
+        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="257"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfIcon: Int = getColumnIndexOrThrow(_stmt, &quot;icon&quot;)"
+        errorLine2="                                      ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="258"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfBlocksJson: Int = getColumnIndexOrThrow(_stmt, &quot;blocksJson&quot;)"
+        errorLine2="                                            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="259"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfIsDeleted: Int = getColumnIndexOrThrow(_stmt, &quot;isDeleted&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="260"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfDeletedAt: Int = getColumnIndexOrThrow(_stmt, &quot;deletedAt&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="261"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfCreatedAt: Int = getColumnIndexOrThrow(_stmt, &quot;createdAt&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="262"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfUpdatedAt: Int = getColumnIndexOrThrow(_stmt, &quot;updatedAt&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="263"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfOrderIndex: Int = getColumnIndexOrThrow(_stmt, &quot;orderIndex&quot;)"
+        errorLine2="                                            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="264"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="FlowUtil.createFlow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    return createFlow(__db, false, arrayOf(&quot;pages&quot;)) { _connection ->"
+        errorLine2="           ~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="315"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfId: Int = getColumnIndexOrThrow(_stmt, &quot;id&quot;)"
+        errorLine2="                                    ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="320"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfParentId: Int = getColumnIndexOrThrow(_stmt, &quot;parentId&quot;)"
+        errorLine2="                                          ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="321"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfWorkspaceId: Int = getColumnIndexOrThrow(_stmt, &quot;workspaceId&quot;)"
+        errorLine2="                                             ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="322"
+            column="46"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfTitle: Int = getColumnIndexOrThrow(_stmt, &quot;title&quot;)"
+        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="323"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfIcon: Int = getColumnIndexOrThrow(_stmt, &quot;icon&quot;)"
+        errorLine2="                                      ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="324"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfBlocksJson: Int = getColumnIndexOrThrow(_stmt, &quot;blocksJson&quot;)"
+        errorLine2="                                            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="325"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfIsDeleted: Int = getColumnIndexOrThrow(_stmt, &quot;isDeleted&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="326"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfDeletedAt: Int = getColumnIndexOrThrow(_stmt, &quot;deletedAt&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="327"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfCreatedAt: Int = getColumnIndexOrThrow(_stmt, &quot;createdAt&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="328"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfUpdatedAt: Int = getColumnIndexOrThrow(_stmt, &quot;updatedAt&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="329"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfOrderIndex: Int = getColumnIndexOrThrow(_stmt, &quot;orderIndex&quot;)"
+        errorLine2="                                            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="330"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="DBUtil__DBUtil_androidKt.performSuspending can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    return performSuspending(__db, true, false) { _connection ->"
+        errorLine2="           ~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="381"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfId: Int = getColumnIndexOrThrow(_stmt, &quot;id&quot;)"
+        errorLine2="                                    ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="386"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfParentId: Int = getColumnIndexOrThrow(_stmt, &quot;parentId&quot;)"
+        errorLine2="                                          ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="387"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfWorkspaceId: Int = getColumnIndexOrThrow(_stmt, &quot;workspaceId&quot;)"
+        errorLine2="                                             ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="388"
+            column="46"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfTitle: Int = getColumnIndexOrThrow(_stmt, &quot;title&quot;)"
+        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="389"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfIcon: Int = getColumnIndexOrThrow(_stmt, &quot;icon&quot;)"
+        errorLine2="                                      ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="390"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfBlocksJson: Int = getColumnIndexOrThrow(_stmt, &quot;blocksJson&quot;)"
+        errorLine2="                                            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="391"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfIsDeleted: Int = getColumnIndexOrThrow(_stmt, &quot;isDeleted&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="392"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfDeletedAt: Int = getColumnIndexOrThrow(_stmt, &quot;deletedAt&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="393"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfCreatedAt: Int = getColumnIndexOrThrow(_stmt, &quot;createdAt&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="394"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfUpdatedAt: Int = getColumnIndexOrThrow(_stmt, &quot;updatedAt&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="395"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfOrderIndex: Int = getColumnIndexOrThrow(_stmt, &quot;orderIndex&quot;)"
+        errorLine2="                                            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="396"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="FlowUtil.createFlow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    return createFlow(__db, false, arrayOf(&quot;pages&quot;)) { _connection ->"
+        errorLine2="           ~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="454"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfId: Int = getColumnIndexOrThrow(_stmt, &quot;id&quot;)"
+        errorLine2="                                    ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="461"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfParentId: Int = getColumnIndexOrThrow(_stmt, &quot;parentId&quot;)"
+        errorLine2="                                          ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="462"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfWorkspaceId: Int = getColumnIndexOrThrow(_stmt, &quot;workspaceId&quot;)"
+        errorLine2="                                             ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="463"
+            column="46"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfTitle: Int = getColumnIndexOrThrow(_stmt, &quot;title&quot;)"
+        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="464"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfIcon: Int = getColumnIndexOrThrow(_stmt, &quot;icon&quot;)"
+        errorLine2="                                      ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="465"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfBlocksJson: Int = getColumnIndexOrThrow(_stmt, &quot;blocksJson&quot;)"
+        errorLine2="                                            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="466"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfIsDeleted: Int = getColumnIndexOrThrow(_stmt, &quot;isDeleted&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="467"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfDeletedAt: Int = getColumnIndexOrThrow(_stmt, &quot;deletedAt&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="468"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfCreatedAt: Int = getColumnIndexOrThrow(_stmt, &quot;createdAt&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="469"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfUpdatedAt: Int = getColumnIndexOrThrow(_stmt, &quot;updatedAt&quot;)"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="470"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="SQLiteStatementUtil__StatementUtilKt.getColumnIndexOrThrow can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="        val _columnIndexOfOrderIndex: Int = getColumnIndexOrThrow(_stmt, &quot;orderIndex&quot;)"
+        errorLine2="                                            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="471"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="DBUtil__DBUtil_androidKt.performSuspending can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    return performSuspending(__db, true, false) { _connection ->"
+        errorLine2="           ~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="522"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="DBUtil__DBUtil_androidKt.performSuspending can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    return performSuspending(__db, false, true) { _connection ->"
+        errorLine2="           ~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="542"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="DBUtil__DBUtil_androidKt.performSuspending can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    return performSuspending(__db, false, true) { _connection ->"
+        errorLine2="           ~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="558"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="DBUtil__DBUtil_androidKt.performSuspending can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    return performSuspending(__db, false, true) { _connection ->"
+        errorLine2="           ~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="572"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="RestrictedApi"
+        message="DBUtil__DBUtil_androidKt.performSuspending can only be called from within the same library group prefix (referenced groupId=`androidx.room` with prefix androidx from groupId=`notes app`)"
+        errorLine1="    return performSuspending(__db, false, true) { _connection ->"
+        errorLine2="           ~~~~~~~~~~~~~~~~~">
+        <location
+            file="build/generated/ksp/debug/kotlin/com/asmody/ordinarynotes/data/local/PageDao_Impl.kt"
+            line="587"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 23"
+        errorLine1="        &lt;item name=&quot;android:windowLightStatusBar&quot; tools:targetApi=&quot;m&quot;>true&lt;/item>"
+        errorLine2="                                                  ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/themes.xml"
+            line="8"
+            column="51"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.drawable.ic_launcher_background_bitmap_round` appears to be unused"
+        errorLine1="&lt;bitmap xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;"
+        errorLine2="^">
+        <location
+            file="src/main/res/drawable/ic_launcher_background_bitmap_round.xml"
+            line="3"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="src/main/res/mipmap-hdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="src/main/res/mipmap-mdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="src/main/res/mipmap-xhdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="src/main/res/mipmap-xxhdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="src/main/res/mipmap-xxxhdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="src/main/res/mipmap-hdpi/ic_launcher_background_bitmap.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="src/main/res/mipmap-mdpi/ic_launcher_background_bitmap.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="src/main/res/mipmap-xhdpi/ic_launcher_background_bitmap.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="src/main/res/mipmap-xxhdpi/ic_launcher_background_bitmap.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="src/main/res/mipmap-xxxhdpi/ic_launcher_background_bitmap.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-hdpi/ic_launcher_background_bitmap_round.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-mdpi/ic_launcher_background_bitmap_round.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-xhdpi/ic_launcher_background_bitmap_round.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-xxhdpi/ic_launcher_background_bitmap_round.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-xxxhdpi/ic_launcher_background_bitmap_round.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-hdpi/ic_launcher_round.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-mdpi/ic_launcher_round.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-xhdpi/ic_launcher_round.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-xxhdpi/ic_launcher_round.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-xxxhdpi/ic_launcher_round.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_launcher_background_bitmap.png, ic_launcher_background_bitmap_round.png">
+        <location
+            file="src/main/res/mipmap-hdpi/ic_launcher_background_bitmap_round.png"/>
+        <location
+            file="src/main/res/mipmap-hdpi/ic_launcher_background_bitmap.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_launcher_background_bitmap.png, ic_launcher_background_bitmap_round.png">
+        <location
+            file="src/main/res/mipmap-mdpi/ic_launcher_background_bitmap_round.png"/>
+        <location
+            file="src/main/res/mipmap-mdpi/ic_launcher_background_bitmap.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_launcher_background_bitmap.png, ic_launcher_background_bitmap_round.png">
+        <location
+            file="src/main/res/mipmap-xhdpi/ic_launcher_background_bitmap_round.png"/>
+        <location
+            file="src/main/res/mipmap-xhdpi/ic_launcher_background_bitmap.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_launcher_background_bitmap.png, ic_launcher_background_bitmap_round.png">
+        <location
+            file="src/main/res/mipmap-xxhdpi/ic_launcher_background_bitmap_round.png"/>
+        <location
+            file="src/main/res/mipmap-xxhdpi/ic_launcher_background_bitmap.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_launcher_background_bitmap.png, ic_launcher_background_bitmap_round.png">
+        <location
+            file="src/main/res/mipmap-xxxhdpi/ic_launcher_background_bitmap_round.png"/>
+        <location
+            file="src/main/res/mipmap-xxxhdpi/ic_launcher_background_bitmap.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_launcher.png, ic_launcher_round.png">
+        <location
+            file="src/main/res/mipmap-hdpi/ic_launcher_round.png"/>
+        <location
+            file="src/main/res/mipmap-hdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_launcher.png, ic_launcher_round.png">
+        <location
+            file="src/main/res/mipmap-mdpi/ic_launcher_round.png"/>
+        <location
+            file="src/main/res/mipmap-mdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_launcher.png, ic_launcher_round.png">
+        <location
+            file="src/main/res/mipmap-xhdpi/ic_launcher_round.png"/>
+        <location
+            file="src/main/res/mipmap-xhdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_launcher.png, ic_launcher_round.png">
+        <location
+            file="src/main/res/mipmap-xxhdpi/ic_launcher_round.png"/>
+        <location
+            file="src/main/res/mipmap-xxhdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_launcher.png, ic_launcher_round.png">
+        <location
+            file="src/main/res/mipmap-xxxhdpi/ic_launcher_round.png"/>
+        <location
+            file="src/main/res/mipmap-xxxhdpi/ic_launcher.png"/>
+    </issue>
+
+</issues>

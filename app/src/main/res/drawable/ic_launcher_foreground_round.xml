@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Round variant of the launcher foreground — uses the round PNG so the
+     square-mask splash cuts cleanly. -->
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:src="@mipmap/ic_launcher_background_bitmap_round"
+    android:gravity="fill" />

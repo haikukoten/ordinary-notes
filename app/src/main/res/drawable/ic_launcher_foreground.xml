@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Adaptive-icon foreground — the brand PNG itself, full size.
+
+  Compose's adaptive-icon layers (background / foreground / monochrome) sit
+  under a launcher-applied mask. With the foreground transparent the mask
+  fills it with the launcher's circle color (white) and hides the brand
+  entirely — which is what previously made the icon look like an empty
+  white bubble in the app drawer.
+
+  Setting the foreground to the same PNG as the background means:
+    - Android-O+ launchers (masked): show the PNG, masked cleanly.
+    - Android-13+ themed icons: pull a grayscale variant from the same
+      image via the `monochrome` layer.
+
+  Note: this exact file lives at all five mipmap densities as PNG; the
+  `<bitmap>` below just wraps it.
+-->
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:src="@mipmap/ic_launcher_background_bitmap"
+    android:gravity="fill" />

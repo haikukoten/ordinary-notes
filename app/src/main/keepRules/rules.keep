@@ -1,0 +1,19 @@
+# Add project specific R8 rules here.
+# AGP will combine all keep rule files in src/main/keepRules to pass to R8
+#
+# For more details, see
+#   https://d.android.com/r/tools/r8/keep-rules
+
+# Keep our sealed Block hierarchy — kotlinx.serialization uses reflection to instantiate
+# the @Serializable subclasses at runtime. Without these rules R8 strips the
+# synthetic `$$serializer` companions and `INSTANCE` fields, breaking deserialization.
+-keepclassmembers class kotlinx.serialization.** { *; }
+-keepclassmembers class com.asmody.ordinarynotes.data.model.** {
+    *** Companion;
+    kotlinx.serialization.KSerializer serializer(...);
+}
+-keep class com.asmody.ordinarynotes.data.model.Block* { *; }
+-keep class com.asmody.ordinarynotes.data.model.RichSpan { *; }
+
+# Room generated code in com.asmody.ordinarynotes.data.local — silence R8/jar warnings.
+-dontwarn com.asmody.ordinarynotes.data.local.**

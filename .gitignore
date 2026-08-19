@@ -1,0 +1,44 @@
+# --- Build outputs --------------------------------------------------------
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.aar
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+release/
+
+# --- Local Gradle / IDE state -------------------------------------------
+.gradle/
+local.properties
+.gradletasknamecache
+
+# --- Android Studio / IntelliJ ------------------------------------------
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+captures/
+.navigation/
+.cxx/
+
+# --- BuildTools / generated ------------------------------------------------
+*.hprof
+*.log
+
+# --- Signing — NEVER commit these -----------------------------------------
+# This is the rule that protects ordinary notes' Play Store updates.
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+app/keystore/comfort-notes-upload.jks
+app/keystore/fingerprints.txt
