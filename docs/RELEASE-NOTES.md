@@ -40,7 +40,7 @@ Made with care for your most private thoughts.
 **Why we ship it under the version label "1.0.0":**
 
 - Application id: `com.asmody.ordinarynotes` (immutable on Play Store).
-- versionCode: 2, versionName: 1.0.0.
+- versionCode: 3, versionName: 1.0.0.
 - Signed with our own upload keystore (RSA-2048, valid until 2051-07-14).
 
 ---
